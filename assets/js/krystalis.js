@@ -419,7 +419,8 @@
           '<span class="rnum">' + esc(d.num || "") + "</span>" +
           '<span class="rmain"><span class="rtitle">' + esc(d.title) + "</span>" +
           (snippet ? '<span class="rsnippet">' + esc(snippet) + "</span>" : "") + "</span>" +
-          '<span class="rdesc">' + esc(d.group || "") + "</span></a>";
+          '<span class="rdesc">' + esc(d.group || "") +
+          (d.minutes ? " · " + d.minutes + " min" : "") + "</span></a>";
       }).join("");
       var first = results.querySelector("a");
       if (first) first.setAttribute("aria-selected", "true");

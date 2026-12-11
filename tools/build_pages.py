@@ -81,6 +81,7 @@ HEAD = """<!doctype html>
       <ol id="toclist"></ol>
       <div class="tocfoot" id="tocfoot">
         <a href="https://github.com/logansolamanhermes/krystelis/issues/new?labels=feedback" target="_blank" rel="noopener">Question? Give us feedback →</a>
+        <a href="https://github.com/logansolamanhermes/krystelis/blob/main/ASSETS.md" target="_blank" rel="noopener">Artwork register ↗</a>
         <a href="https://github.com/logansolamanhermes/krystelis" target="_blank" rel="noopener">Repository ↗</a>
       </div>
     </nav>
@@ -94,7 +95,7 @@ HEAD = """<!doctype html>
       <span class="esc">ESC</span>
     </div>
     <div class="results" id="results"></div>
-    <div class="searchfoot"><span>↑ ↓ navigate</span><span>↵ open</span><span>KRYSTALIS® Index</span></div>
+    <div class="searchfoot"><span>↑ ↓ navigate</span><span>↵ open</span><span>esc close</span><span style="margin-left:auto">KRYSTALIS® Index</span></div>
   </div>
 </div>
 

@@ -23,7 +23,10 @@ for item in CFG["nav"]:
         continue
     raw = md.read_text(encoding="utf-8")
     body = re.sub(r"^---\n.*?\n---\n", "", raw, flags=re.S)
+    # per-page read time ~ 200 wpm for the body
+    words = len(strip_md(body).split())
     entries.append({
+        "minutes": max(1, round(words / 200)),
         "num": item["num"],
         "title": item["title"],
         "slug": item["slug"],

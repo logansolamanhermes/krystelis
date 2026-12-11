@@ -60,11 +60,13 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 | Fig 02.3 | Logo & The Pebble Icon | `lockup-misuse-grid.svg` | reserved |
 | Fig 03.1 | Graphic Ingredients | `index-anatomy.svg` | reserved |
 | Fig 03.2 | Graphic Ingredients | `topographic-overlay.svg` | reserved |
-| Fig 04.1 | Typography | `type-specimen.svg` | reserved |
+| Fig 04.1 | Typography & Hierarchy | `type-specimen.svg` | reserved |
 | Fig 05.1 | Color & Brand Volume | `volume-tiers.svg` | reserved |
-| Fig 06.1 | Photography | `field-vs-studio.jpg` | reserved |
-| Fig 06.2 | Photography | `matcha-summit.jpg` | reserved |
-| Fig 07.1 | Motion | `index-glide-storyboard.svg` | reserved |
+| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | reserved |
+| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | reserved |
+| Fig 06.2 | Photography & Art Direction | `zdepth-framing.svg` | reserved |
+| Fig 06.3 | Photography & Art Direction | `matcha-summit.jpg` | reserved |
+| Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | reserved |
 | Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | reserved |
 | Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | reserved |
 
