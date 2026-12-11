@@ -636,7 +636,14 @@ pre code { color: inherit; background: none; border: 0; padding: 0; white-space:
     transition: transform 0.26s var(--ease);
     box-shadow: 12px 0 40px rgba(0, 0, 0, 0.18);
   }
-  body[data-drawer="open"] .sidebar { transform: none; }
+  body[data-drawer="open"] .sidebar {
+    transform: translateX(0) !important;
+    animation: drawerIn 0.26s var(--ease) both;
+  }
+  @keyframes drawerIn {
+    from { transform: translateX(-102%); }
+    to { transform: translateX(0); }
+  }
   body[data-drawer="open"]::after {
     content: ""; position: fixed; inset: var(--header-h) 0 0 0; z-index: 65;
     background: rgba(13, 13, 13, 0.4);
