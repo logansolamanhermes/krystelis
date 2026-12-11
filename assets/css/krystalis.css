@@ -674,3 +674,13 @@ pre code { color: inherit; background: none; border: 0; padding: 0; white-space:
   body { background: #fff; color: #000; }
   .article h2 { page-break-after: avoid; }
 }
+
+/* --- artwork register thumbnails --------------------------------------- */
+.artwork-register td { vertical-align: middle; }
+.artwork-register img {
+  width: 200px; max-width: 100%;
+  border: 1px solid var(--line); border-radius: 4px;
+  background: var(--bg-sunken);
+}
+.artwork-register code { display: block; margin-top: 6px; font-size: 9.5px; }
+figure img.reject { border-style: dotted; }

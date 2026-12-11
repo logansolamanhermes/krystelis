@@ -14,9 +14,7 @@ The rules that travel. Everything in this section exists because a partner, a pl
 When partnering with other brands, the **KRYSTALIS®** logo must always appear first, in **1.2X** larger type, separated by a vertical rule.
 
 <figure>
-  <div class="figslot" data-asset="cobrand-lockup.svg" data-ref="Fig 09.1" data-size="1600 × 700">
-    Co-brand lockup — KRYSTALIS at 1.2X, vertical rule, partner mark at 1.0X.
-  </div>
+  <img src="assets/img/cobrand-lockup.svg" alt="Co-brand lockup — KRYSTALIS at 1.2X, vertical rule, partner mark at 1.0X." loading="lazy">
   <figcaption><span class="fig-no">Fig 09.1</span><span>Co-brand lockup with 1.2X scale differential. Slot: <code>cobrand-lockup.svg</code></span></figcaption>
 </figure>
 

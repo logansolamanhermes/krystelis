@@ -23,9 +23,7 @@ Set exclusively in **ALL-CAPS** with **−3%** tracking. Sentence case is strict
 | Caption | Book (400) | 7 pt | +2% | Sentence case |
 
 <figure>
-  <div class="figslot" data-asset="type-specimen.svg" data-ref="Fig 04.1" data-size="1600 × 900">
-    Type specimen — H1 through caption ladder, tracking annotations at the margin.
-  </div>
+  <img src="assets/img/type-specimen.svg" alt="Type specimen — H1 through caption ladder, tracking annotations at the margin." loading="lazy">
   <figcaption><span class="fig-no">Fig 04.1</span><span>Display ladder with tracking annotations. Slot: <code>type-specimen.svg</code></span></figcaption>
 </figure>
 

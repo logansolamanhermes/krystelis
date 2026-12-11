@@ -10,9 +10,7 @@ Adapting strict global apparel licensing standards across every physical stitch.
 <div class="indexbar"><span>PRODUCTION SPEC</span><span class="fill"></span><span>NECK · TAGLESS · HEM</span></div>
 
 <figure>
-  <div class="figslot" data-asset="labels-exploded.svg" data-ref="Fig 08.1" data-size="1600 × 1100">
-    Exploded label diagram — woven neck label, tagless heat-transfer, exterior hem tab, with measurements.
-  </div>
+  <img src="assets/img/labels-exploded.svg" alt="Exploded label diagram — woven neck label, tagless heat-transfer, exterior hem tab, with measurements." loading="lazy">
   <figcaption><span class="fig-no">Fig 08.1</span><span>Label system exploded view. Slot: <code>labels-exploded.svg</code></span></figcaption>
 </figure>
 

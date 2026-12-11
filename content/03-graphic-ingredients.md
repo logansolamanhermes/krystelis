@@ -15,9 +15,7 @@ Drawing from broadcast-grade modular identity systems, Krystalis uses two signat
 A horizontal typographic bar flanked by two vertical **Thermal-Psyched Crimson** tick-marks. The bar carries either metric data or an editorial title, never both. The tick-marks are the only element in the system permitted to be perfectly vertical and perfectly crimson at the same time.
 
 <figure>
-  <div class="figslot" data-asset="index-anatomy.svg" data-ref="Fig 03.1" data-size="1600 × 520">
-    Anatomy of the Timestamp Index — tick-mark, padding 0.5X, headline word, tick-mark.
-  </div>
+  <img src="assets/img/index-anatomy.svg" alt="Anatomy of the Timestamp Index — tick-mark, padding 0.5X, headline word, tick-mark." loading="lazy">
   <figcaption><span class="fig-no">Fig 03.1</span><span>Index anatomy with annotated 0.5X padding. Slot: <code>index-anatomy.svg</code></span></figcaption>
 </figure>
 
@@ -52,9 +50,7 @@ The Index displays one of two classes of content:
 A subtle system of hairline contour grids overlaid on imagery — proof that a $110 t-shirt has undergone rigorous aerospace-grade research.
 
 <figure>
-  <div class="figslot" data-asset="topographic-overlay.svg" data-ref="Fig 03.2" data-size="1600 × 900">
-    Topographic contour overlay — hairline contours, 12% opacity, on field photography.
-  </div>
+  <img src="assets/img/topographic-overlay.svg" alt="Topographic contour overlay — hairline contours, 12% opacity, on field photography." loading="lazy">
   <figcaption><span class="fig-no">Fig 03.2</span><span>Contour overlay specimen. Slot: <code>topographic-overlay.svg</code></span></figcaption>
 </figure>
 

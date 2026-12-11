@@ -14,9 +14,7 @@ For digital promos, social reels, and investor pitch decks. Motion in this syste
 Index tick-marks move continuously along the X-axis, decelerating smoothly without ever coming to a complete stop — symbolising Devin's endless scroll through old archive timestamps.
 
 <figure>
-  <div class="figslot" data-asset="index-glide-storyboard.svg" data-ref="Fig 07.1" data-size="1600 × 700">
-    Six-frame storyboard, tick-mark positions, easing curve overlay.
-  </div>
+  <img src="assets/img/index-glide-storyboard.svg" alt="Six-frame storyboard, tick-mark positions, easing curve overlay." loading="lazy">
   <figcaption><span class="fig-no">Fig 07.1</span><span>Index-glide storyboard with friction curve. Slot: <code>index-glide-storyboard.svg</code></span></figcaption>
 </figure>
 

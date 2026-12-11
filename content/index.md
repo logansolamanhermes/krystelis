@@ -51,26 +51,30 @@ Three behaviours govern every page that follows, and every decision that cites t
 
 ## ARTWORK REGISTER
 
-Every page reserves a fixed slot for its visual. Slots are listed here so the register can be audited in one place. Until a slot is filled, it renders as a labelled placeholder with the exact filename expected.
+Every page reserves a fixed slot for its visual. Slots are listed here so the register can be audited in one place. All 14 slots are filled — each row below shows the actual artwork, with its filename underneath.
 
-| Ref | Page | Asset file | Status |
-| --- | --- | --- | --- |
-| Fig 02.1 | Logo & The Pebble Icon | `pebble-lockup.svg` | done |
-| Fig 02.2 | Logo & The Pebble Icon | `pebble-mantra-lockup.svg` | done |
-| Fig 02.3 | Logo & The Pebble Icon | `lockup-misuse-grid.svg` | done |
-| Fig 03.1 | Graphic Ingredients | `index-anatomy.svg` | done |
-| Fig 03.2 | Graphic Ingredients | `topographic-overlay.svg` | done |
-| Fig 04.1 | Typography & Hierarchy | `type-specimen.svg` | done |
-| Fig 05.1 | Color & Brand Volume | `volume-tiers.svg` | done |
-| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | done |
-| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | done |
-| Fig 06.2 | Photography & Art Direction | `zdepth-framing.svg` | done |
-| Fig 06.3 | Photography & Art Direction | `matcha-summit.jpg` | done |
-| Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | done |
-| Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | done |
-| Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | done |
+<table class="artwork-register">
+<thead><tr><th>Ref</th><th>Page</th><th>Artwork</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Fig 02.1</td><td>Logo &amp; The Pebble Icon</td><td><img src="assets/img/pebble-lockup.svg" alt="Pebble + wordmark, primary horizontal lockup" loading="lazy"><code>pebble-lockup.svg</code></td><td>done</td></tr>
+<tr><td>Fig 02.2</td><td>Logo &amp; The Pebble Icon</td><td><img src="assets/img/pebble-mantra-lockup.svg" alt="Mantra lockup — Pebble, wordmark, 2pt divider, CALIBRATING." loading="lazy"><code>pebble-mantra-lockup.svg</code></td><td>done</td></tr>
+<tr><td>Fig 02.3</td><td>Logo &amp; The Pebble Icon</td><td><img src="assets/img/lockup-misuse-grid.svg" alt="Misuse grid — 6 panels: tilted, stretched, drop-shadowed, un-trademarked synonym, bullet-point, re-coloured." loading="lazy"><code>lockup-misuse-grid.svg</code></td><td>done</td></tr>
+<tr><td>Fig 03.1</td><td>Graphic Ingredients</td><td><img src="assets/img/index-anatomy.svg" alt="Anatomy of the Timestamp Index — tick-mark, padding 0.5X, headline word, tick-mark." loading="lazy"><code>index-anatomy.svg</code></td><td>done</td></tr>
+<tr><td>Fig 03.2</td><td>Graphic Ingredients</td><td><img src="assets/img/topographic-overlay.svg" alt="Topographic contour overlay — hairline contours, 12% opacity, on field photography." loading="lazy"><code>topographic-overlay.svg</code></td><td>done</td></tr>
+<tr><td>Fig 04.1</td><td>Typography &amp; Hierarchy</td><td><img src="assets/img/type-specimen.svg" alt="Type specimen — H1 through caption ladder, tracking annotations at the margin." loading="lazy"><code>type-specimen.svg</code></td><td>done</td></tr>
+<tr><td>Fig 05.1</td><td>Color &amp; Brand Volume</td><td><img src="assets/img/volume-tiers.svg" alt="Three-tier volume chart — Low, Medium, High with ratio bars and context labels." loading="lazy"><code>volume-tiers.svg</code></td><td>done</td></tr>
+<tr><td>Fig 06.1a</td><td>Photography &amp; Art Direction</td><td><img src="assets/img/field-vs-studio.jpg" alt="Field: overcast hill, subject mid-stride, beverage in hand" loading="lazy"><code>field-vs-studio.jpg</code></td><td>done</td></tr>
+<tr><td>Fig 06.1b</td><td>Photography &amp; Art Direction</td><td><img src="assets/img/studio-reject.jpg" alt="Studio: seamless paper, softbox, no terrain" loading="lazy"><code>studio-reject.jpg</code></td><td>done</td></tr>
+<tr><td>Fig 06.2</td><td>Photography &amp; Art Direction</td><td><img src="assets/img/zdepth-framing.svg" alt="Z-depth framing diagram — Pebble portal, subject through the circle, foreground ridge." loading="lazy"><code>zdepth-framing.svg</code></td><td>done</td></tr>
+<tr><td>Fig 06.3</td><td>Photography &amp; Art Direction</td><td><img src="assets/img/matcha-summit.jpg" alt="Matcha-summit reference: subject at summit, iced matcha, overcast ridge." loading="lazy"><code>matcha-summit.jpg</code></td><td>done</td></tr>
+<tr><td>Fig 07.1</td><td>Motion &amp; Broadcast</td><td><img src="assets/img/index-glide-storyboard.svg" alt="Six-frame storyboard, tick-mark positions, easing curve overlay." loading="lazy"><code>index-glide-storyboard.svg</code></td><td>done</td></tr>
+<tr><td>Fig 08.1</td><td>Apparel &amp; Labeling</td><td><img src="assets/img/labels-exploded.svg" alt="Exploded label diagram — woven neck label, tagless heat-transfer, exterior hem tab, with measurements." loading="lazy"><code>labels-exploded.svg</code></td><td>done</td></tr>
+<tr><td>Fig 09.1</td><td>Digital &amp; Co-Branding</td><td><img src="assets/img/cobrand-lockup.svg" alt="Co-brand lockup — KRYSTALIS at 1.2X, vertical rule, partner mark at 1.0X." loading="lazy"><code>cobrand-lockup.svg</code></td><td>done</td></tr>
+</tbody>
+</table>
 
 ## CHANGE LOG
 
 - **v1.0** — System published. Ten sections, twelve reserved artworks, zero vector files received.
 - **v1.1** — All 14 artworks added: eleven SVG diagrams (pebble-lockup.svg, pebble-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, topographic-overlay.svg, type-specimen.svg, volume-tiers.svg, zdepth-framing.svg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg) and three photographs (field-vs-studio.jpg, studio-reject.jpg, matcha-summit.jpg), uploaded to assets/img/ in commit 3815099. External-brand reference removed from the overview.
+- **v1.2** — Artwork Register now shows a real thumbnail for every artwork (11 SVG diagrams + 3 photographs), and every section figure is embedded directly as an image instead of loading through a script slot.

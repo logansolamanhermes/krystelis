@@ -15,15 +15,11 @@ Never photograph models in a sterile studio. Subjects must be captured outdoors 
 
 <div class="grid2">
   <figure>
-    <div class="figslot" data-asset="field-vs-studio.jpg" data-ref="Fig 06.1-a" data-size="2400 × 1600">
-      Field: overcast hill, subject mid-stride, beverage in hand
-    </div>
+    <img src="assets/img/field-vs-studio.jpg" alt="Field: overcast hill, subject mid-stride, beverage in hand" loading="lazy">
     <figcaption><span class="fig-no">APPROVED</span><span>Field. Slot: <code>field-vs-studio.jpg</code></span></figcaption>
   </figure>
   <figure>
-    <div class="figslot" data-asset="studio-reject.jpg" data-ref="Fig 06.1-b" data-size="2400 × 1600" data-tone="reject">
-      Studio: seamless paper, softbox, no terrain
-    </div>
+    <img src="assets/img/studio-reject.jpg" alt="Studio: seamless paper, softbox, no terrain" loading="lazy" class="reject">
     <figcaption><span class="fig-no">REJECTED</span><span>Studio. Slot: <code>studio-reject.jpg</code></span></figcaption>
   </figure>
 </div>
@@ -33,9 +29,7 @@ Never photograph models in a sterile studio. Subjects must be captured outdoors 
 Subjects should be layered **through** The Pebble portal — creating foreground/background depth that implies the wearer is stepping into a proprietary micro-climate.
 
 <figure>
-  <div class="figslot" data-asset="zdepth-framing.svg" data-ref="Fig 06.2" data-size="1600 × 900">
-    Z-depth framing diagram — Pebble portal, subject through the circle, foreground ridge.
-  </div>
+  <img src="assets/img/zdepth-framing.svg" alt="Z-depth framing diagram — Pebble portal, subject through the circle, foreground ridge." loading="lazy">
   <figcaption><span class="fig-no">Fig 06.2</span><span>Portal framing diagram, three depth planes. Slot: <code>zdepth-framing.svg</code></span></figcaption>
 </figure>
 
@@ -49,9 +43,7 @@ Subjects should be layered **through** The Pebble portal — creating foreground
 If the subject's beverage is more prominent than the elevation gain, the frame is rejected — unless the beverage is the calibration instrument, in which case it must be **iced**, **artisanal**, and **labelled**.
 
 <figure>
-  <div class="figslot" data-asset="matcha-summit.jpg" data-ref="Fig 06.3" data-size="2400 × 1600">
-    Matcha-summit reference: subject at summit, iced matcha, overcast ridge.
-  </div>
+  <img src="assets/img/matcha-summit.jpg" alt="Matcha-summit reference: subject at summit, iced matcha, overcast ridge." loading="lazy">
   <figcaption><span class="fig-no">Fig 06.3</span><span>Matcha-summit reference frame. Slot: <code>matcha-summit.jpg</code></span></figcaption>
 </figure>
 

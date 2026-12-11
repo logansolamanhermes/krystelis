@@ -30,9 +30,7 @@ Krystalis scales its visual presence across three distinct **Brand Volume Toolki
 | **High** | 80% Thermal-Psyched Crimson / 20% Glacial Void | Emergency brand alerts, out-of-stock drops, cease-and-desist notifications. |
 
 <figure>
-  <div class="figslot" data-asset="volume-tiers.svg" data-ref="Fig 05.1" data-size="1600 × 700">
-    Three-tier volume chart — Low, Medium, High with ratio bars and context labels.
-  </div>
+  <img src="assets/img/volume-tiers.svg" alt="Three-tier volume chart — Low, Medium, High with ratio bars and context labels." loading="lazy">
   <figcaption><span class="fig-no">Fig 05.1</span><span>Volume tiers with ratio bars. Slot: <code>volume-tiers.svg</code></span></figcaption>
 </figure>
 

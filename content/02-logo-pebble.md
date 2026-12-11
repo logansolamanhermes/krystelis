@@ -17,9 +17,7 @@ A simple black circle representing *"from the tundra to the tide."* It is the po
 <p>Never refer to it as a "dot." The Pebble is a peer-reviewed unit of terrain. A dot is what your printer does.</p></div>
 
 <figure>
-  <div class="figslot" data-asset="pebble-lockup.svg" data-ref="Fig 02.1" data-size="1600 × 500">
-    Pebble + wordmark, primary horizontal lockup
-  </div>
+  <img src="assets/img/pebble-lockup.svg" alt="Pebble + wordmark, primary horizontal lockup" loading="lazy">
   <figcaption><span class="fig-no">Fig 02.1</span><span>Primary horizontal lockup — Pebble at 0.5X to the left of the wordmark. Slot: <code>pebble-lockup.svg</code></span></figcaption>
 </figure>
 
@@ -35,9 +33,7 @@ A simple black circle representing *"from the tundra to the tide."* It is the po
 When paired with the brand mantra, a vertical **2 pt** divider bar separates the logo from the word *CALIBRATING.*. This bar symbolises the boundary between people who invent words and people who merely use them.
 
 <figure>
-  <div class="figslot" data-asset="pebble-mantra-lockup.svg" data-ref="Fig 02.2" data-size="1600 × 420">
-    Mantra lockup — Pebble, wordmark, 2pt divider, CALIBRATING.
-  </div>
+  <img src="assets/img/pebble-mantra-lockup.svg" alt="Mantra lockup — Pebble, wordmark, 2pt divider, CALIBRATING." loading="lazy">
   <figcaption><span class="fig-no">Fig 02.2</span><span>Mantra lockup. Divider is 2 pt at 100% scale, scaled linearly. Slot: <code>pebble-mantra-lockup.svg</code></span></figcaption>
 </figure>
 
@@ -56,9 +52,7 @@ Defined by **the Pebble**: clear space on all four sides equals one Pebble diame
 ## STRICT MISUSE RULES
 
 <figure>
-  <div class="figslot" data-asset="lockup-misuse-grid.svg" data-ref="Fig 02.3" data-size="1600 × 900">
-    Misuse grid — 6 panels: tilted, stretched, drop-shadowed, un-trademarked synonym, bullet-point, re-coloured.
-  </div>
+  <img src="assets/img/lockup-misuse-grid.svg" alt="Misuse grid — 6 panels: tilted, stretched, drop-shadowed, un-trademarked synonym, bullet-point, re-coloured." loading="lazy">
   <figcaption><span class="fig-no">Fig 02.3</span><span>Six-panel misuse grid, each panel marked with a crimson bar. Slot: <code>lockup-misuse-grid.svg</code></span></figcaption>
 </figure>
 
