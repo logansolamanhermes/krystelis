@@ -430,17 +430,25 @@
   function initDrawer() {
     var b = document.getElementById("burger");
     if (!b) return;
-    b.addEventListener("click", function () {
-      var open = document.body.getAttribute("data-drawer") === "open";
-      document.body.setAttribute("data-drawer", open ? "closed" : "open");
+    var open = false;
+    var setDrawer = function (state) {
+      open = state;
+      document.body.setAttribute("data-drawer", state ? "open" : "closed");
+    };
+
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setDrawer(!open);
     });
+
     document.getElementById("sidebar").addEventListener("click", function (e) {
-      if (e.target.closest("a")) document.body.setAttribute("data-drawer", "closed");
+      if (e.target.closest("a")) setDrawer(false);
     });
+
     document.addEventListener("click", function (e) {
-      if (document.body.getAttribute("data-drawer") !== "open") return;
+      if (!open) return;
       if (e.target.closest && (e.target.closest(".sidebar") || e.target.closest("#burger"))) return;
-      document.body.setAttribute("data-drawer", "closed");
+      setDrawer(false);
     });
   }
 
