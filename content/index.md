@@ -5,7 +5,7 @@ file: index.md
 ---
 # OVERVIEW & CONTENTS
 
-This document is the system of record for the KRYSTALIS® identity. It is ordered the way the National Geographic guidelines are ordered: philosophy first, then the mark, then the devices that organise information, then type, colour, image, motion, and the physical object. Anything that appears below the fold of this page is a rule, not a suggestion.
+This document is the system of record for the KRYSTALIS® identity. It is ordered philosophy first, then the mark, then the devices that organise information, then type, colour, image, motion, and the physical object. Anything that appears below the fold of this page is a rule, not a suggestion.
 
 <div class="indexbar"><span>METRIC DATA</span><span class="fill"></span><span>10 SECTIONS</span></div>
 
@@ -55,21 +55,22 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 | Ref | Page | Asset file | Status |
 | --- | --- | --- | --- |
-| Fig 02.1 | Logo & The Pebble Icon | `pebble-lockup.svg` | reserved |
-| Fig 02.2 | Logo & The Pebble Icon | `pebble-mantra-lockup.svg` | reserved |
-| Fig 02.3 | Logo & The Pebble Icon | `lockup-misuse-grid.svg` | reserved |
-| Fig 03.1 | Graphic Ingredients | `index-anatomy.svg` | reserved |
-| Fig 03.2 | Graphic Ingredients | `topographic-overlay.svg` | reserved |
-| Fig 04.1 | Typography & Hierarchy | `type-specimen.svg` | reserved |
-| Fig 05.1 | Color & Brand Volume | `volume-tiers.svg` | reserved |
-| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | reserved |
-| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | reserved |
-| Fig 06.2 | Photography & Art Direction | `zdepth-framing.svg` | reserved |
-| Fig 06.3 | Photography & Art Direction | `matcha-summit.jpg` | reserved |
-| Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | reserved |
-| Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | reserved |
-| Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | reserved |
+| Fig 02.1 | Logo & The Pebble Icon | `pebble-lockup.svg` | done |
+| Fig 02.2 | Logo & The Pebble Icon | `pebble-mantra-lockup.svg` | done |
+| Fig 02.3 | Logo & The Pebble Icon | `lockup-misuse-grid.svg` | done |
+| Fig 03.1 | Graphic Ingredients | `index-anatomy.svg` | done |
+| Fig 03.2 | Graphic Ingredients | `topographic-overlay.svg` | done |
+| Fig 04.1 | Typography & Hierarchy | `type-specimen.svg` | done |
+| Fig 05.1 | Color & Brand Volume | `volume-tiers.svg` | done |
+| Fig 06.1a | Photography & Art Direction | `field-vs-studio.jpg` | done |
+| Fig 06.1b | Photography & Art Direction | `studio-reject.jpg` | done |
+| Fig 06.2 | Photography & Art Direction | `zdepth-framing.svg` | done |
+| Fig 06.3 | Photography & Art Direction | `matcha-summit.jpg` | done |
+| Fig 07.1 | Motion & Broadcast | `index-glide-storyboard.svg` | done |
+| Fig 08.1 | Apparel & Labeling | `labels-exploded.svg` | done |
+| Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | done |
 
 ## CHANGE LOG
 
 - **v1.0** — System published. Ten sections, twelve reserved artworks, zero vector files received.
+- **v1.1** — Fourteen artworks added: pebble-lockup.svg, pebble-mantra-lockup.svg, lockup-misuse-grid.svg, index-anatomy.svg, topographic-overlay.svg, type-specimen.svg, volume-tiers.svg, field-vs-studio.jpg, studio-reject.jpg, zdepth-framing.svg, matcha-summit.jpg, index-glide-storyboard.svg, labels-exploded.svg, cobrand-lockup.svg. All Artwork Register slots now done. External-brand reference removed from the overview.
