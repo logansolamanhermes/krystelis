@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#F4F2EC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D9381E">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="190" y="95" width="1285" height="280" fill="none" stroke="#9A978D" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="190" y="82" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9A978D" text-anchor="start" font-weight="400">CLEAR SPACE — 1 PEBBLE DIAMETER</text>
+<circle cx="325" cy="235" r="45" fill="#0D0D0D"/>
+<text textLength="920" lengthAdjust="spacingAndGlyphs" x="420" y="285" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="142" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">KRYSTALIS</text>
+<text x="1352" y="200" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#0D0D0D">®</text>
+<line x1="370" y1="330" x2="420" y2="330" stroke="#D9381E" stroke-width="2"/><line x1="370" y1="324" x2="370" y2="336" stroke="#D9381E" stroke-width="2"/><line x1="420" y1="324" x2="420" y2="336" stroke="#D9381E" stroke-width="2"/>
+<text x="395" y="360" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D9381E" text-anchor="middle" font-weight="400">0.5X</text>
+<line x1="280" y1="420" x2="370" y2="420" stroke="#D9381E" stroke-width="2"/><line x1="280" y1="414" x2="280" y2="426" stroke="#D9381E" stroke-width="2"/><line x1="370" y1="414" x2="370" y2="426" stroke="#D9381E" stroke-width="2"/>
+<text x="325" y="450" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D9381E" text-anchor="middle" font-weight="400">0.9X  =  PEBBLE DIAMETER</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6A685F" text-anchor="start" font-weight="400">PEBBLE 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+</svg>

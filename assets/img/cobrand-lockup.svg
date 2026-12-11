@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F4F2EC"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D9381E">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0D0D0D" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<circle cx="140" cy="190" r="36" fill="#0D0D0D"/>
+<text textLength="620" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">KRYSTALIS</text>
+<text x="832" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#0D0D0D">®</text>
+<rect x="880" y="145" width="2" height="90" fill="#0D0D0D"/>
+<text x="881" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#6A685F" text-anchor="middle" font-weight="400">1 PT · 1 PEBBLE Ø</text>
+<rect x="930" y="160" width="70" height="70" fill="none" stroke="#0D0D0D" stroke-width="2"/>
+<text x="1020" y="215" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6A685F" text-anchor="start" font-weight="400">KRYSTALIS AT 1.2X · PARTNER AT 1.0X · KRYSTALIS FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0D0D0D" text-anchor="start" font-weight="400">STACKED VARIANT — KRYSTALIS TOP</text>
+<circle cx="110" cy="430" r="24" fill="#0D0D0D"/>
+<text x="150" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">KRYSTALIS</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#0D0D0D" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#0D0D0D" stroke-width="2"/>
+<text x="130" y="544" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#D9381E" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<circle cx="940" cy="430" r="24" fill="#0D0D0D"/>
+<text x="980" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">KRYSTALIS</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#0D0D0D" stroke-width="2"/>
+<text x="1350" y="444" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#D9381E" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#D9381E" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6A685F" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PEBBLE Ø AROUND COMPOSITE</text>
+</svg>
